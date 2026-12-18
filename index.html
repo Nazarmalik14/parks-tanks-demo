@@ -3,19 +3,19 @@
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#14312b;background:#f4f8f6;line-height:1.5}
 .wrap{max-width:1080px;margin:auto;padding:20px}.demo{background:#fff3cd;padding:10px;text-align:center;font-weight:bold}
-.hero{background:linear-gradient(135deg,#1b7a43,#2f9e44);color:white;padding:48px 20px;border-radius:0 0 28px 28px}
-.hero h1{font-size:42px;line-height:1.1;margin:8px 0}.hero p{font-size:19px;max-width:720px}.badge{display:inline-block;background:#eaf7ee;color:#1b7a43;padding:6px 12px;border-radius:20px;font-weight:bold}
+.hero{background:linear-gradient(135deg,#2a7f6f,#3a9a87);color:white;padding:48px 20px;border-radius:0 0 28px 28px}
+.hero h1{font-size:42px;line-height:1.1;margin:8px 0}.hero p{font-size:19px;max-width:720px}.badge{display:inline-block;background:#e8f4f0;color:#2a7f6f;padding:6px 12px;border-radius:20px;font-weight:bold}
 .btn{display:inline-block;background:#ffb703;color:#222;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;font-size:16px}
-.btn2{background:white;color:#1b7a43}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:22px 0}
-.card{background:white;padding:22px;border-radius:18px;box-shadow:0 4px 18px #0001}.card h3{margin-top:0;color:#1b7a43}
-.price{font-size:34px;font-weight:bold;color:#1b7a43}label{font-weight:bold;display:block;margin-top:14px}
+.btn2{background:white;color:#2a7f6f}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:22px 0}
+.card{background:white;padding:22px;border-radius:18px;box-shadow:0 4px 18px #0001}.card h3{margin-top:0;color:#2a7f6f}
+.price{font-size:34px;font-weight:bold;color:#2a7f6f}label{font-weight:bold;display:block;margin-top:14px}
 input,select,textarea{width:100%;padding:13px;border:1px solid #b9ccc5;border-radius:10px;font-size:16px;margin-top:5px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:650px){.two{grid-template-columns:1fr}.hero h1{font-size:32px}}
-.faq button{margin:5px;padding:10px 14px;border-radius:20px;border:1px solid #2f9e44;background:white;color:#1b7a43;cursor:pointer;font-weight:bold}
-.answer{background:#f2fbf4;padding:16px;border-radius:12px;min-height:58px}.out{background:#14312b;color:white;padding:18px;border-radius:14px;white-space:pre-wrap;display:none}
+.faq button{margin:5px;padding:10px 14px;border-radius:20px;border:1px solid #3a9a87;background:white;color:#2a7f6f;cursor:pointer;font-weight:bold}
+.answer{background:#f4faf7;padding:16px;border-radius:12px;min-height:58px}.out{background:#14312b;color:white;padding:18px;border-radius:14px;white-space:pre-wrap;display:none}
 .small{font-size:14px;color:#5b6f69}footer{padding:28px;text-align:center;color:#5b6f69}
 
-.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#123524,#1b7a43,#8fd14f);background-size:220% 220%;animation:flow 9s ease infinite}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#173f35,#2a7f6f,#9fd8c9);background-size:220% 220%;animation:flow 9s ease infinite}
 @keyframes flow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
 .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff22;animation:float 6s ease-in-out infinite}
 .hero:before{width:220px;height:220px;right:-60px;top:-70px}.hero:after{width:130px;height:130px;right:150px;bottom:-60px;animation-delay:1.5s}
@@ -24,21 +24,21 @@ input,select,textarea{width:100%;padding:13px;border:1px solid #b9ccc5;border-ra
 .btn{transition:.25s}.btn:hover{transform:translateY(-2px) scale(1.02)}
 .reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.show{opacity:1;transform:none}
 .price{transition:.3s}.badge{animation:pulse 2.4s infinite}@keyframes pulse{50%{transform:scale(1.05)}}
-.progress{height:10px;background:#eaf7ee;border-radius:20px;overflow:hidden}.bar{height:100%;width:0;background:#06d6a0;transition:width .6s}
+.progress{height:10px;background:#e8f4f0;border-radius:20px;overflow:hidden}.bar{height:100%;width:0;background:#06d6a0;transition:width .6s}
 
-body{background:linear-gradient(180deg,#f7fff8,#eef8f0)}
-.hero h1{letter-spacing:-1px}.card{border:1px solid #cfe8d4;border-radius:24px}
+body{background:linear-gradient(180deg,#fbfaf5,#eef6f2)}
+.hero h1{letter-spacing:-1px}.card{border:1px solid #cfe3dc;border-radius:24px}
 .sticky{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;text-align:center}
-.sticky a{display:inline-block;background:#123524;color:white;padding:15px 26px;border-radius:999px;text-decoration:none;font-weight:bold;box-shadow:0 12px 30px #0003;animation:pulse 2.6s infinite}
+.sticky a{display:inline-block;background:#173f35;color:white;padding:15px 26px;border-radius:999px;text-decoration:none;font-weight:bold;box-shadow:0 12px 30px #0003;animation:pulse 2.6s infinite}
 .trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.trust span{background:#ffffff2b;border:1px solid #ffffff55;padding:8px 12px;border-radius:999px}
-input:focus,select:focus,textarea:focus{outline:3px solid #f2cc8f;border-color:#2f9e44}
+input:focus,select:focus,textarea:focus{outline:3px solid #f2cc8f;border-color:#3a9a87}
 </style></head><body>
 <div class="demo">Preview for Park's Tanks - test bookings go to the page maker, not the owner yet.</div>
 <header class="hero"><div class="wrap"><span class="badge">25+ years septic tank experience</span>
 <h1>Septic tank emptying in Lancashire, made easy.</h1>
 <p>See a clear price guide, answer a few quick questions, and request your booking in under 2 minutes. No long phone call needed.</p>
 <a class="btn" href="#book">Book tank emptying</a> <a class="btn btn2" href="#price">See price guide</a>
-<p><strong>Based in Carnforth, Lancashire.</strong> Exact service areas to be confirmed by the owner.</p><div class="trust"><span>Price guide</span><span>Online booking</span><span>Yearly reminder</span><span>Quick answers</span></div></div></header>
+<p><strong>Based in Carnforth, Lancashire.</strong> Exact service areas to be confirmed by the owner.</p><div class="trust"><span>Family run 25+ years</span><span>Fully insured</span><span>Emergency service</span><span>Yearly reminder</span></div><p><a href="tel:01524272842" style="color:white;font-weight:bold">Call 015242 72842</a></p></div></header>
 <main class="wrap">
 <section class="grid reveal">
 <div class="card"><h3>1. Tell us about your tank</h3><p>Postcode, tank size, access and last empty date.</p></div>
